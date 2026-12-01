@@ -1,0 +1,21 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# Maven
+target/
+
+# VS Code
+.vscode/
+
+# IDE files
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
